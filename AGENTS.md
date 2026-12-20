@@ -1,3 +1,15 @@
+# Project conventions
+
+Read `README.md` for the folder structure, routing, state management, styling and translation rules. In short:
+
+- `src/app` holds routes only. Business logic goes in `src/features/<feature>`; features do not import each other.
+- Default to Server Components. Add `"use client"` to the smallest component that needs it.
+- Every visible string comes from `src/i18n/locales`, in every language.
+- Use MUI for components and Tailwind for layout. Colors come from `src/theme/theme.ts`.
+- Build links with `localizePath(routes.x, lng)`.
+- Validate the input of every Server Action with Zod.
+- Run `pnpm check` and `pnpm build` before finishing.
+
 <!-- BEGIN:nextjs-agent-rules -->
 
 ## This is NOT the Next.js you know
